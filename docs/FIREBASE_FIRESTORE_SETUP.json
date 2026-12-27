@@ -1,0 +1,84 @@
+{
+  "database_type": "Cloud Firestore",
+  "project_id": "du-attendance-system",
+  "department": "Computer Science Department",
+  "collections": [
+    {
+      "collection_name": "users",
+      "description": "Stores instructor and student account profiles indexed by Firebase Auth UID",
+      "example_document": {
+        "uid": "FIREBASE_AUTH_UID_EXAMPLE",
+        "name": "Ins. Yared",
+        "email": "yared@cs.du.edu.et",
+        "employeeId": "DU-CS-4092",
+        "department": "Computer Science",
+        "role": "INSTRUCTOR",
+        "assignedCourseCodes": ["CS 101", "CS 302", "CS 405"],
+        "createdAt": "2026-11-10T09:00:00Z"
+      }
+    },
+    {
+      "collection_name": "courses",
+      "description": "Computer Science department courses assigned to instructors",
+      "example_document": {
+        "id": "CS-101-A",
+        "code": "CS 101",
+        "name": "Introduction to Programming & Logic",
+        "department": "Computer Science",
+        "instructorUid": "FIREBASE_AUTH_UID_EXAMPLE",
+        "enrolledStudentsCount": 45,
+        "buildingRoom": "CS Building - Lab 102",
+        "schedule": "Mon / Wed 09:00 - 10:30 AM",
+        "semester": "Fall 2026"
+      }
+    },
+    {
+      "collection_name": "timetables",
+      "description": "Weekly class schedules and lecture/lab assignments",
+      "example_document": {
+        "id": "TT-101",
+        "instructorUid": "FIREBASE_AUTH_UID_EXAMPLE",
+        "courseCode": "CS 101",
+        "courseName": "Introduction to Programming",
+        "dayOfWeek": "Monday",
+        "startTime": "09:00 AM",
+        "endTime": "10:30 AM",
+        "type": "LECTURE",
+        "groupSection": "Group A",
+        "classroom": "CS Hall 101"
+      }
+    },
+    {
+      "collection_name": "sessions",
+      "description": "Active and past attendance sessions created by instructors",
+      "example_document": {
+        "id": "SESS-984210",
+        "courseId": "CS-101-A",
+        "instructorUid": "FIREBASE_AUTH_UID_EXAMPLE",
+        "courseCode": "CS 101",
+        "courseName": "Introduction to Programming",
+        "buildingRoom": "CS Building - Lab 102",
+        "startTime": "2026-11-10T10:00:00Z",
+        "durationMinutes": 30,
+        "remainingSeconds": 1800,
+        "presentCount": 18,
+        "totalEnrolled": 45,
+        "status": "ACTIVE",
+        "geofenceId": "CS_BUILDING_ZONE_ALPHA"
+      },
+      "sub_collections": [
+        {
+          "collection_name": "checkins",
+          "example_document": {
+            "studentId": "DU-CS-101",
+            "studentName": "Abebe Bikila",
+            "checkInTime": "2026-11-10T10:05:00Z",
+            "method": "GPS_GEOFENCE",
+            "status": "PRESENT"
+          }
+        }
+      ]
+    }
+  ],
+  "security_rules": "rules_version = '2'; service cloud.firestore { match /databases/{database}/documents { match /{document=**} { allow read, write: if request.auth != null; } } }"
+}

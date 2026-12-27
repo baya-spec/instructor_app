@@ -1,0 +1,135 @@
+<resources>
+    <string name="app_name">DU Attendance</string>
+
+    <!-- Teacher auth: brand -->
+    <string name="teacher_brand_title">Dilla University</string>
+    <string name="teacher_brand_subtitle">GeoAttend DU • Teacher</string>
+
+    <!-- Teacher auth: welcome -->
+    <string name="teacher_welcome_title">Teacher Sign In</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="sign_up_with_email">Sign up with email</string>
+    <string name="sign_in">Sign in</string>
+
+    <!-- Teacher auth: form labels -->
+    <string name="full_name_label">Full name</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm password</string>
+
+    <!-- Teacher auth: register -->
+    <string name="teacher_register_title">Sign up with email</string>
+    <string name="create_account">Create account</string>
+
+    <!-- Teacher auth: validation errors -->
+    <string name="error_full_name_required">Enter your full name.</string>
+    <string name="error_email_required">Enter your email address.</string>
+    <string name="error_email_invalid">Enter a valid email address.</string>
+    <string name="error_password_required">Enter your password.</string>
+    <string name="error_password_short">Password must be at least 8 characters and include a capital letter, a lowercase letter, a number and a special character.</string>
+    <string name="password_rules_hint">At least 8 characters with a capital letter, a lowercase letter, a number and a special character (for example @ # $ !).</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+
+    <!-- Teacher auth: verify -->
+    <string name="verify_title">Verify your email</string>
+    <string name="verify_message">We sent a verification link to %1$s. Open it, then tap I verified my email.</string>
+    <string name="verify_spam_hint">Not seeing it? Check your spam or junk folder.</string>
+    <string name="verify_button">I verified my email</string>
+    <string name="resend_email">Resend email</string>
+    <string name="resend_email_countdown">Resend email (%1$ds)</string>
+    <string name="use_different_email">Use a different email</string>
+    <string name="verification_resent">Verification email sent.</string>
+    <string name="verification_not_yet">Email not verified yet. Open the link in your inbox first.</string>
+    <string name="verification_save_failed">Your email is verified, but saving your profile failed. Check your connection and try again.</string>
+
+    <!-- Teacher auth: complete profile -->
+    <string name="complete_profile_title">Complete profile</string>
+    <string name="continue_button">Continue</string>
+
+    <!-- Teacher auth: pending approval -->
+    <string name="pending_title">Pending approval</string>
+    <string name="pending_message">Your account is waiting for approval. Your courses will appear for students once the administrator approves your account.</string>
+    <string name="check_again">Check again</string>
+    <string name="sign_out">Sign out</string>
+    <string name="still_pending">Still waiting for approval.</string>
+
+    <!-- Teacher auth: sign in -->
+    <string name="teacher_sign_in_title">Sign in</string>
+
+    <!-- Teacher auth: errors -->
+    <string name="error_google_sign_in_failed">Google sign-in failed. Try again.</string>
+    <string name="error_google_no_account">No Google account found on this device. Add a Google account, then try again.</string>
+    <string name="error_sign_in_cancelled">Sign-in cancelled</string>
+    <string name="error_generic">Something went wrong. Try again.</string>
+    <string name="error_no_user">No signed-in user.</string>
+    <string name="error_resend_wait">Please wait before requesting another email.</string>
+    <string name="error_email_in_use">This email already has an account. Sign in instead.</string>
+    <string name="error_weak_password">The password is too weak. Use at least 8 characters.</string>
+    <string name="error_wrong_credentials">Incorrect email or password.</string>
+    <string name="error_not_allowed">Email sign-up is not enabled for this project. Contact the administrator.</string>
+    <string name="error_too_many_attempts">Too many attempts. Wait a few minutes, then try again.</string>
+    <string name="error_network">No internet connection. Check your network and try again.</string>
+    <string name="error_no_teacher_account">No teacher account found. Create one first.</string>
+
+    <!-- Teacher auth: sign in / sign up screens -->
+    <string name="teacher_sign_up_title">Create teacher account</string>
+    <string name="new_teacher_create_account">New teacher? Create an account</string>
+    <string name="already_have_account_sign_in">Already have an account? Sign in</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="or_divider">or</string>
+    <string name="delete_account">Delete account</string>
+
+    <!-- Teacher auth: form labels (extended) -->
+    <string name="college_label">College</string>
+    <string name="department_label">Department</string>
+    <string name="employee_id_label">Employee ID</string>
+    <string name="course_code_label">Course code</string>
+    <string name="course_title_label">Course title</string>
+    <string name="semester_label">Semester</string>
+    <string name="academic_year_label">Academic year</string>
+    <string name="semester_one">Semester I</string>
+    <string name="semester_two">Semester II</string>
+    <string name="add_another_course">Add another course</string>
+    <string name="courses_you_teach">Courses you teach</string>
+
+    <!-- Teacher auth: validation errors (extended) -->
+    <string name="error_college_required">Enter your college.</string>
+    <string name="error_department_required">Enter your department.</string>
+    <string name="error_employee_id_required">Enter your employee ID.</string>
+    <string name="error_course_code_required">Enter a course code.</string>
+    <string name="error_course_title_required">Enter a course title.</string>
+    <string name="error_academic_year_required">Enter the academic year.</string>
+    <string name="error_at_least_one_course">Add at least one course.</string>
+    <string name="password_reset_sent">Password reset email sent.</string>
+
+    <!-- Messages -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_empty">No message threads yet.</string>
+    <string name="send_message">Send</string>
+    <string name="message_hint">Type a message</string>
+    <string name="attach_file">Attach file</string>
+    <string name="open_messages">Messages</string>
+    <!-- Create class session -->
+    <string name="create_session_location_title">Location</string>
+    <string name="gps_stand_in_classroom">Stand in the middle of the classroom.</string>
+    <string name="use_current_location">Use my current location</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="gps_accuracy_format">+- %1$.0f m</string>
+    <string name="label_length_meters">Length in meters</string>
+    <string name="label_width_meters">Width in meters</string>
+    <string name="qr_backup_label">QR backup</string>
+    <string name="start_session_button">Start Live Attendance Session</string>
+    <string name="error_location_not_ready">Your location is not ready yet. Stand in the classroom and tap Use my current location.</string>
+    <string name="error_length_width_range">Length and width must be between 2 and 100 meters.</string>
+    <string name="error_location_unavailable">Could not get your location. Try again.</string>
+    <!-- Open attendance -->
+    <string name="room_name_label">Room name</string>
+    <string name="room_length_label">Room length (m)</string>
+    <string name="room_width_label">Room width (m)</string>
+    <string name="location_captured">Location captured.</string>
+    <string name="location_not_captured">Location not captured yet.</string>
+    <string name="open_attendance_button">Open Attendance</string>
+    <string name="location_poor_signal">Move to the middle of the room and wait for a better GPS signal.</string>
+</resources>

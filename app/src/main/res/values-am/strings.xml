@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">DU Attendance</string>
+
+
+    <string name="password_rules_hint">ቢያንስ 8 ቁምፊዎች፣ አንድ ትልቅ ፊደል፣ አንድ ትንሽ ፊደል፣ አንድ ቁጥር እና አንድ ልዩ ምልክት (ለምሳሌ @ # $ !) ያካትቱ።</string>
+    <string name="verification_save_failed">ኢሜይልዎ ተረጋግጧል፣ ነገር ግን መገለጫዎን ማስቀመጥ አልተቻለም። ግንኙነትዎን ይመልከቱ እና እንደገና ይሞክሩ።</string>
+    <string name="employee_id_label">የሠራተኛ መታወቂያ ቁጥር</string>
+    <string name="error_employee_id_required">የሠራተኛ መታወቂያ ቁጥርዎን ያስገቡ።</string>
+
+    <!-- Teacher auth: brand -->
+    <string name="teacher_brand_title">ድላ ዩኒቨርሲቲ</string>
+    <string name="teacher_brand_subtitle">GeoAttend DU • መምህር</string>
+
+    <!-- Teacher auth: welcome -->
+    <string name="teacher_welcome_title">የመምህር መግቢያ</string>
+    <string name="continue_with_google">በGoogle ይቀጥሉ</string>
+    <string name="sign_up_with_email">በኢሜይል ይመዝገቡ</string>
+    <string name="sign_in">ይግቡ</string>
+
+    <!-- Teacher auth: form labels -->
+    <string name="full_name_label">ሙሉ ስም</string>
+    <string name="email_label">ኢሜይል</string>
+    <string name="password_label">የይለፍ ቃል</string>
+    <string name="confirm_password_label">የይለፍ ቃል ያረጋግጡ</string>
+
+    <!-- Teacher auth: register -->
+    <string name="teacher_register_title">በኢሜይል ይመዝገቡ</string>
+    <string name="create_account">መለያ ይፍጠሩ</string>
+
+    <!-- Teacher auth: validation errors -->
+    <string name="error_full_name_required">ሙሉ ስምዎን ያስገቡ።</string>
+    <string name="error_email_required">የኢሜይል አድራሻዎን ያስገቡ።</string>
+    <string name="error_email_invalid">ትክክለኛ የኢሜይል አድራሻ ያስገቡ።</string>
+    <string name="error_password_required">የይለፍ ቃልዎን ያስገቡ።</string>
+    <string name="error_password_short">የይለፍ ቃል ቢያንስ 8 ቁምፊዎች መሆን አለበት።</string>
+    <string name="error_password_mismatch">የይለፍ ቃላቱ አይመሳሰሉም።</string>
+
+    <!-- Teacher auth: verify -->
+    <string name="verify_title">ኢሜይልዎን ያረጋግጡ</string>
+    <string name="verify_message">የማረጋገጫ ማገናኛ ወደ %1$s ልከናል። ማገናኛውን ይክፈቱ፣ ከዚያ “ኢሜይሌን አረጋገጥኩ” የሚለውን ይጫኑ።</string>
+    <string name="verify_spam_hint">አላዩትም? የስፓም ወይም የጁንክ ፎልደርዎን ይመልከቱ።</string>
+    <string name="verify_button">ኢሜይሌን አረጋገጥኩ</string>
+    <string name="resend_email">ኢሜይል እንደገና ላክ</string>
+    <string name="resend_email_countdown">ኢሜይል እንደገና ላክ (%1$d ሰ)</string>
+    <string name="use_different_email">ሌላ ኢሜይል ይጠቀሙ</string>
+    <string name="verification_resent">የማረጋገጫ ኢሜይል ተልኳል።</string>
+    <string name="verification_not_yet">ኢሜይሉ እስካሁን አልተረጋገጠም። መጀመሪያ በገባዊዎ ውስጥ ያለውን ማገናኛ ይክፈቱ።</string>
+
+    <!-- Teacher auth: complete profile -->
+    <string name="complete_profile_title">መገለጫ ያጠናቅቁ</string>
+    <string name="continue_button">ይቀጥሉ</string>
+
+    <!-- Teacher auth: pending approval -->
+    <string name="pending_title">ማረጋገጫ በመጠበቅ ላይ</string>
+    <string name="pending_message">መለያዎ ማረጋገጫ በመጠበቅ ላይ ነው። አስተዳዳሪው ሲያጸድቀው ኮርሶችዎ ለተማሪዎች ይታያሉ።</string>
+    <string name="check_again">እንደገና ይመልከቱ</string>
+    <string name="sign_out">ይውጡ</string>
+    <string name="still_pending">አሁንም ማረጋገጫ በመጠበቅ ላይ ነው።</string>
+
+    <!-- Teacher auth: sign in -->
+    <string name="teacher_sign_in_title">ይግቡ</string>
+
+    <!-- Teacher auth: errors -->
+    <string name="error_google_sign_in_failed">በGoogle መግባት አልተሳካም። እንደገና ይሞክሩ።</string>
+    <string name="error_google_no_account">በዚህ መሣሪያ ላይ Google መለያ አልተገኘም። የGoogle መለያ ያክሉ፣ ከዚያ እንደገና ይሞክሩ።</string>
+    <string name="error_sign_in_cancelled">መግባት ተሰርዟል</string>
+    <string name="error_generic">የሆነ ችግር ተፈጥሯል። እንደገና ይሞክሩ።</string>
+    <string name="error_no_user">የገባ ተጠቃሚ የለም።</string>
+    <string name="error_resend_wait">ሌላ ኢሜይል ከመጠየቅዎ በፊት ይጠብቁ።</string>
+    <string name="error_email_in_use">ይህ ኢሜይል አስቀድሞ መለያ አለው። ይግቡ።</string>
+    <string name="error_weak_password">የይለፍ ቃል ደካማ ነው። ቢያንስ 8 ቁምፊዎችን ይጠቀሙ።</string>
+    <string name="error_wrong_credentials">የተሳሳተ ኢሜይል ወይም የይለፍ ቃል።</string>
+    <string name="error_not_allowed">በዚህ ፕሮጀክት ውስጥ በኢሜይል መመዝገብ አልተንቃ ነው። አስተዳዳሪውን ያነጋግሩ።</string>
+    <string name="error_too_many_attempts">ብዙ ሙከራዎች። ጥቂት ደቂቃ ይጠብቁ፣ ከዚያ እንደገና ይሞክሩ።</string>
+    <string name="error_network">የበይነመረብ ግንኙነት የለም። የኔትወርክዎን ያረጋግጡ እንደገና ይሞክሩ።</string>
+    <string name="error_no_teacher_account">የመምህር መለያ አልተገኘም። መጀመሪያ ይፍጠሩ።</string>
+
+    <string name="teacher_sign_up_title">የመምህር መለያ ይፍጠሩ</string>
+    <string name="new_teacher_create_account">አዲስ መምህር? መለያ ይፍጠሩ</string>
+    <string name="already_have_account_sign_in">መለያ አለዎት? ይግቡ</string>
+    <string name="forgot_password">የይለፍ ቃል ረሱ?</string>
+    <string name="or_divider">ወይም</string>
+    <string name="delete_account">መለያ ሰርዝ</string>
+
+    <string name="college_label">ኮሌጅ</string>
+    <string name="department_label">ክፍል</string>
+    <string name="course_code_label">የኮርስ ኮድ</string>
+    <string name="course_title_label">የኮርስ ርዕስ</string>
+    <string name="semester_label">ሴሜስተር</string>
+    <string name="academic_year_label">የትምህርት ዓመት</string>
+    <string name="semester_one">ሴሜስተር I</string>
+    <string name="semester_two">ሴሜስተር II</string>
+    <string name="add_another_course">ሌላ ኮርስ ያክሉ</string>
+    <string name="courses_you_teach">የሚያስተምሩት ኮርሶች</string>
+
+    <string name="error_college_required">ኮሌጅዎን ያስገቡ።</string>
+    <string name="error_department_required">ክፍልዎን ያስገቡ።</string>
+    <string name="error_course_code_required">የኮርስ ኮድ ያስገቡ።</string>
+    <string name="error_course_title_required">የኮርስ ርዕስ ያስገቡ።</string>
+    <string name="error_academic_year_required">የትምህርት ዓመቱን ያስገቡ።</string>
+    <string name="error_at_least_one_course">ቢያንስ አንድ ኮርስ ያክሉ።</string>
+    <string name="password_reset_sent">የይለፍ ቃል ማደሻ ኢሜይል ተልኳል።</string>
+
+    <!-- Messages -->
+    <string name="messages_title">መልዕክቶች</string>
+    <string name="messages_empty">እስካሁን ምንም የመልዕክት ሰንሰለት የለም።</string>
+    <string name="send_message">ላክ</string>
+    <string name="message_hint">መልዕክት ይጻፉ</string>
+    <string name="attach_file">ፋይል አያይዝ</string>
+    <string name="open_messages">መልዕክቶች</string>
+    <!-- Create class session -->
+    <string name="create_session_location_title">Location</string>
+    <string name="gps_stand_in_classroom">Stand in the middle of the classroom.</string>
+    <string name="use_current_location">Use my current location</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="gps_accuracy_format">+- %1$.0f m</string>
+    <string name="label_length_meters">Length in meters</string>
+    <string name="label_width_meters">Width in meters</string>
+    <string name="qr_backup_label">QR backup</string>
+    <string name="start_session_button">Start Live Attendance Session</string>
+    <string name="error_location_not_ready">Your location is not ready yet. Stand in the classroom and tap Use my current location.</string>
+    <string name="error_length_width_range">Length and width must be between 2 and 100 meters.</string>
+    <string name="error_location_unavailable">Could not get your location. Try again.</string>
+    <!-- Open attendance -->
+    <string name="room_name_label">Room name</string>
+    <string name="room_length_label">Room length (m)</string>
+    <string name="room_width_label">Room width (m)</string>
+    <string name="location_captured">Location captured.</string>
+    <string name="location_not_captured">Location not captured yet.</string>
+    <string name="open_attendance_button">Open Attendance</string>
+    <string name="location_poor_signal">Move to the middle of the room and wait for a better GPS signal.</string>
+</resources>
