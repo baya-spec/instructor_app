@@ -42,6 +42,11 @@ class LoginViewModel(
             return
         }
 
+        if (!state.emailInput.contains("@")) {
+            _uiState.update { it.copy(errorMessage = "Please enter a valid email address.") }
+            return
+        }
+
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, errorMessage = null) }
             when (val result = authRepository.login(state.emailInput, state.passwordInput)) {
